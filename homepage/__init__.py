@@ -8,7 +8,7 @@ def in_right_folder():
     actual_folder = check50.internal.student_dir.name
     if actual_folder != EXPECTED_FOLDER:
         raise check50.Failure(
-            f"Expected to be in folder '{EXPECTED_FOLDER}'.",
+            f"Expected to be in folder '{EXPECTED_FOLDER}' not '{actual_folder}'.",
             help=f"Navigate to your {EXPECTED_FOLDER} folder and try again."
         )
 
