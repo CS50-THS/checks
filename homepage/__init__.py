@@ -1,3 +1,5 @@
+import os
+from pathlib import Path
 import check50
 
 EXPECTED_FOLDER = "website"
