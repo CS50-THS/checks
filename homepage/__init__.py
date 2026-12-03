@@ -9,7 +9,7 @@ def in_right_folder():
     if actual_folder != EXPECTED_FOLDER:
         raise check50.Failure(
             f"Expected to be in folder '{EXPECTED_FOLDER}'.",
-            help=f"Navigate to your {EXPECTED_FOLDER} folder) and try again."
+            help=f"Navigate to your {EXPECTED_FOLDER} folder and try again."
         )
 
 @check50.check(in_right_folder)
