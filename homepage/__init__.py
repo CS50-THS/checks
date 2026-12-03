@@ -5,7 +5,8 @@ EXPECTED_FOLDER = "website"
 @check50.check()
 def in_right_folder():
     """submitted from the correct directory"""
-    actual_folder = check50.internal.student_dir.name
+    pwd = os.environ.get("PWD", "")
+    actual_folder = Path(pwd).name
     if actual_folder != EXPECTED_FOLDER:
         raise check50.Failure(
             f"Expected to be in folder '{EXPECTED_FOLDER}'.",
